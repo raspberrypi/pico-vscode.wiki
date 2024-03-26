@@ -1,3 +1,3 @@
-Welcome to the vscode-raspberry-pi-pico wiki!
+Welcome to the pico-vscode wiki!
 
-- [Beta setup](https://github.com/paulober/vscode-raspberry-pi-pico/wiki/Beta-Setup)
+- [Beta setup](https://github.com/raspberrypi/pico-vscode/wiki/Beta-Setup)
