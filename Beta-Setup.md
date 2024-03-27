@@ -1,4 +1,8 @@
-Install extension with `code --install-extension path-to.vsix` or in the GUI `Extensions > three dots > install vsix`.
+The latest .vsix beta release can be downloaded from [here](https://github.com/raspberrypi/pico-vscode/releases)
+
+If you would like to try the top of tree (or a release from a specific pull request), those can be downloaded from [here](https://github.com/raspberrypi/pico-vscode/actions/workflows/release.yml) - simply select the commit you want to try, and download the artifact
+
+Install the extension with `code --install-extension path-to.vsix` or in the GUI `Extensions > three dots > install vsix`.
 
 ## Make sure you meet following requirements:
 
